@@ -70,7 +70,7 @@ class Builder {
   /** Estimated energy, as the height the train could coast up to, m. */
   head: number;
   private estimated = 0;
-  private readonly random: () => number;
+  readonly random: () => number;
 
   constructor(random: () => number, height: number) {
     this.random = random;
